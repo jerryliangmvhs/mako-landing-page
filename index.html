@@ -1,10 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
+    <title>Garage 803 Racing</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/x-icon" href="/icon.png">
-    <title>Mako Landing Page</title>
+    <meta property="og:image" content="https://garage803racing.org/images/preview-image.jpg">
+    <meta property="og:site_name" content="Garage 803 Racing" />
+    <meta property="og:title" content="Garage 803 Racing - Home" />
+    <meta property="twitter:title" content="Garage 803 Racing - Home" />
+    <meta property="og:url" content="https://garage803racing.org/" />
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Welcome to Garage 803 Racing Solar Car Team! We are a team of high school students that compete in the Solar Car Challenge. We are based in Mountain View / Los Altos region in California. As a 501(c)(3) non profit organization, we are dedicated to designing, constructing, and competing with solar-powered vehicles while motivating hands-on STEM education and sustainability."/>
+    
+    <meta property="og:image:secure_url" content="https://garage803racing.org/images/preview-image.jpg"/>
+    <meta property="twitter:image" content="https://garage803racing.org/images/preview-image.jpg"/>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:description" content="Welcome to Garage 803 Racing Solar Car Team! We are a team of high school students that compete in the Solar Car Challenge. We are based in Mountain View / Los Altos region in California. As a 501(c)(3) non profit organization, we are dedicated to designing, constructing, and competing with solar-powered vehicles while motivating hands-on STEM education and sustainability.">
+
+    <link rel="icon" type="image/x-icon" href="https://garage803racing.org/images/browser-site-icon.png">
 </head>
 <style>
     @font-face{
@@ -87,7 +100,7 @@
     .continue-button{
         color: white;
         position: absolute;
-        top: 85%;
+        top: 72.5%;
         left: 50%;
         transform: translateX(-50%);
         background: none;
@@ -218,5 +231,12 @@
         requestAnimationFrame(animate);
         }   
         countUp(distanceTraveled, 0, 114.3, 1500);
+
+
+
+        if (!localStorage.getItem("hasVisited")) {
+            localStorage.setItem("hasVisited", "true");
+            alert("Welcome to the Garage 803 Racing Website! Drag the model of the car to interact!");
+        }
     </script>
 </html>
